@@ -1,0 +1,32 @@
+baseURL = "https://Abisai203.github.io/"
+languageCode = "es-mx"
+title = "Perfil de Abisai"
+theme = "hugo-profile"
+
+[params]
+title = "Abisai Reyes"
+description = "Estudiante de Desarrollo para Dispositivos Inteligentes"
+
+  [params.navbar]
+    align = "ms-auto"
+
+  [params.hero]
+    enable = true
+    intro = "Hola, soy"
+    title = "Abisai Reyes."
+    subtitle = "Desarrollador y estudiante"
+    content = "Bienvenido a mi página personal creada con Hugo y GitHub Pages."
+    image = "/images/profile.jpg"
+
+    [params.hero.socialLinks]
+      [[params.hero.socialLinks.fontAwesomeIcons]]
+        icon = "fab fa-github"
+        url = "https://github.com/Abisai203"
+
+      [[params.hero.socialLinks.fontAwesomeIcons]]
+        icon = "fab fa-instagram"
+        url = "https://www.instagram.com/mis.areyes?igsh=MW1hbmI0ZTJ0bTF4Nw=="
+
+      [[params.hero.socialLinks.fontAwesomeIcons]]
+        icon = "fab fa-facebook"
+        url = "https://www.facebook.com/share/1Ctpgr1ZMF/"
